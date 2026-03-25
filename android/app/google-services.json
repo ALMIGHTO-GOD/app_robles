@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "453156052216",
+    "project_id": "agregar-proyecto-d02a6",
+    "storage_bucket": "agregar-proyecto-d02a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453156052216:android:0f54de15f3786c3db5af0d",
+        "android_client_info": {
+          "package_name": "com.example.app_robles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqSFfe0ZjP4PiM35tfe3QzlwrUQFPaHQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
